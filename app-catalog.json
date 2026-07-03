@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "status": "work_in_progress",
+  "warning": "Dieses App-System ist noch in Arbeit und nicht fuer produktiven Einsatz durch Dritte freigegeben.",
+  "owner": "mpwh23",
+  "branch": "main",
+  "apps": [
+    {
+      "key": "einkauf",
+      "name": "Einkaufsliste",
+      "visibility": "public",
+      "repo": "https://github.com/mpwh23/einkaufsliste.git",
+      "branch": "main",
+      "status": "work_in_progress"
+    },
+    {
+      "key": "todo",
+      "name": "TODO",
+      "visibility": "public",
+      "repo": "https://github.com/mpwh23/todoliste.git",
+      "branch": "main",
+      "status": "work_in_progress"
+    },
+    {
+      "key": "strom",
+      "name": "Stromnetze",
+      "visibility": "public",
+      "repo": "https://github.com/mpwh23/stromnetze.git",
+      "branch": "main",
+      "status": "work_in_progress"
+    }
+  ]
+}
